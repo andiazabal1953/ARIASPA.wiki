@@ -1,4 +1,4 @@
-##### _[torna all'indice](https://github.com/andiazabal1953/ARIASPA/wiki)_
+##### _[torna alla Home](https://github.com/andiazabal1953/ARIASPA/wiki)_
 
 | NOME JOB | PATH | DATA SCHEDULAZIONE | START | SI| NO | Nome del job che rilascia | NOTE | TEST PROD CLOUD |
 --- | -------------------------------------- | --- | --- | --- | --- | --- | --- | ------------------ |
