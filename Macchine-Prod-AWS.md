@@ -1,4 +1,4 @@
-##### _[torna all'indice](https://github.com/andiazabal1953/ARIASPA/wiki/INDICE)_
+##### _[torna alla Home](https://github.com/andiazabal1953/ARIASPA/wiki)_
 
 | Hostname on cloud | Utente | Nome applicativo | IP Primario Cloud| IP Secondari | Porte | CPU | RAM | OS | Partizioni dischi | Spazio totale | Colonna1 | Colonna2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
