@@ -1,5 +1,5 @@
 ***
-# **Macchine Prod AWS**
+# **Macchine Prod AWS 2024**
  
 | Hostname on cloud | Utente | Nome applicativo | IP Primario Cloud| IP Secondari | Porte | CPU | RAM | OS | Partizioni dischi | Spazio totale | Colonna1 | Colonna2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
